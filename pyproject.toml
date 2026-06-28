@@ -1,0 +1,23 @@
+[project]
+name = "agentic-ai-multistep"
+version = "0.1.0"
+description = "Manual async multi-agent pipeline for decomposing and executing complex tasks."
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+agentic-task = "agentic_system.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
